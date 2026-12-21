@@ -1,4 +1,4 @@
-FROM registry.redhat.io/openshift4/ose-ansible-rhel9-operator:v4.19.0@sha256:8dd7d182c0174273c71e5eb8978454f6e60b3da8bf3a1a6c145378806a379adf
+FROM registry.redhat.io/openshift4/ose-ansible-rhel9-operator:v4.19.0@sha256:87948b39e214f2b8c5e98317e01828025722325c4f3b6801c073055e9cf43657
 
 USER root
 
